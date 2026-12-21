@@ -1,4 +1,11 @@
 name = "Wasiu Qudus"
+age = 22
+height = 1.75
 
 print(name)
-print("name")
+print(age)
+print(height)
+
+print(type(name))
+print(type(age))
+print(type(height))
